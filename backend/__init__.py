@@ -1,0 +1,1 @@
+"""Seatable FastAPI backend package."""

@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #17221f;
+  background: #f7f8f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --forest: #102d29;
+  --forest-soft: #1b403a;
+  --lime: #c9f477;
+  --canvas: #f7f8f3;
+  --surface: #fff;
+  --ink: #17221f;
+  --muted: #64746c;
+  --line: #dce5df;
+  --green: #27834f;
+  --amber: #b7791f;
+  --red: #c43d3d;
+  --blue: #3769b0;
+  --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  --heading: Manrope, Inter, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button, a, select { -webkit-tap-highlight-color: transparent; }
+button { color: inherit; }
+a { color: inherit; text-decoration: none; }
+::selection { color: var(--forest); background: var(--lime); }
+:focus-visible { outline: 3px solid #699a38; outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
